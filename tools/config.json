@@ -1,0 +1,33 @@
+{
+ "n": 5692,
+ "name": "Workplace Safety Basics Chronicler",
+ "function": "workplace safety basics chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#118ab2",
+ "layout": "kit",
+ "port": 56920,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Safety events to record (workplace safety routines)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 52 a30 30 0 0 1 60 0 M20 52 h80 v10 H20 Z M44 38 v-8 h32 v8\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 84 h32 M44 98 h20\" stroke=\"#118ab2\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
