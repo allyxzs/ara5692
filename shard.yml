@@ -1,0 +1,10 @@
+name: ara5692
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Workplace Safety Basics Chronicler — workplace safety basics chronicler with timeline, milestones, notes and retrospective (ARA 5692, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5692:
+    main: src/main.cr
